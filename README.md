@@ -19,7 +19,7 @@ That's it. The action:
 ```yaml
 - uses: divergedev/setup-diverge@v1
   with:
-    version: '0.28.0'
+    version: '0.30.0'
 ```
 
 ### Full workflow example
